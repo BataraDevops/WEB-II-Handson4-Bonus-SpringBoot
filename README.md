@@ -40,12 +40,12 @@ Ini membuktikan bahwa default scope Bean adalah Singleton.
 
 ### Eksperimen 1: Bandingkan Output Tiap Profile
 | Konfigurasi | Default | Dev | Prod |
-|:---:|:---:| :---: |
+|:---:|:---:| :---: | :---: |
 | Port | 8080 | 8081 | 80 |
 | Greeting prefix | Selamat datang | Hai (DEV MODE) | Selamat datang |
 | Dark mode | false | true | false |
 | Admin email | admin@example.com | dev-admin@localhost | admin@company.com |
-| Log level | DEBUG | DEBUG |INFO|
+| Log level | DEBUG | DEBUG | INFO |
 
 ### Eksperimen 2: Default Value @Value
 Apakah error? **YA**
